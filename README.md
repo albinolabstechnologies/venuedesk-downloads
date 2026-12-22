@@ -7,7 +7,8 @@ VenueDesk is an offline-first app for running event, marriage and function halls
 - Android phone or tablet
 - Free 14-day trial with everything working
 - Works without internet; your data stays on your device
-- More about VenueDesk: https://venuedesk.app
+- More about VenueDesk: https://www.albinolabstechnologies.com/venue-desk
+- Owner's guide, step by step: https://www.albinolabstechnologies.com/venue-desk/guide
 
 To install, open the downloaded file. If Android asks, allow installing apps from your browser.
 
